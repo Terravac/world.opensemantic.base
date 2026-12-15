@@ -15,7 +15,7 @@
             "globalID": "world.opensemantic.base",
             "label": "OSW Base",
             "description": "Provides base items like Article, Person, Project",
-            "version": "0.42.8.6",
+            "version": "0.42.8.7",
             "requiredPackages": [
                 "world.opensemantic.core"
             ],
@@ -1175,6 +1175,9 @@
                         "header": {
                             "urlPath": "Category/OSWfe72974590fd4e8ba94cd4e8366375e8.slot_header.wikitext"
                         },
+                        "header_template": {
+                            "urlPath": "Category/OSWfe72974590fd4e8ba94cd4e8366375e8.slot_header_template.wikitext"
+                        },
                         "jsondata": {
                             "urlPath": "Category/OSWfe72974590fd4e8ba94cd4e8366375e8.slot_jsondata.json"
                         },
@@ -1788,6 +1791,9 @@
                         },
                         "header": {
                             "urlPath": "Category/OSWe5aa96bffb1c4d95be7fbd46142ad203.slot_header.wikitext"
+                        },
+                        "header_template": {
+                            "urlPath": "Category/OSWe5aa96bffb1c4d95be7fbd46142ad203.slot_header_template.wikitext"
                         },
                         "jsondata": {
                             "urlPath": "Category/OSWe5aa96bffb1c4d95be7fbd46142ad203.slot_jsondata.json"

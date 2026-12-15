@@ -13,14 +13,16 @@
      }'>
 </div>
 {{#ask: [[HasInput::{{FULLPAGENAME}}]]
+|?#=Seite
 |?HasStartDateAndTime#LOCL@TO=Startzeit
 |?HasCreator=Ersteller
 |?HasDescription=Beschreibung
 |?HasImage=Bilder
 |?HasFileAttachment=Dokumente
+|?#-=Messdaten
 |format=template
 |template=Prozesszeile
-|intro=<table class="wikitable sortable"><tr><th>Seite</th><th>Startzeit</th><th>Ersteller</th><th>Beschreibung</th><th>Anhänge</th></tr>
+|intro=<table class="wikitable sortable"><tr><th>Seite</th><th>Startzeit</th><th>Ersteller</th><th>Beschreibung</th><th>Anhänge</th><th>Messdaten</th></tr>
 |outro=</table>
 |sort=HasStartDateAndTime
 |order=desc

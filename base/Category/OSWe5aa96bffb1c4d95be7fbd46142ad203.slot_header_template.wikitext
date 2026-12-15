@@ -1,0 +1,3 @@
+{{#ifexpr: {{#ask: [[{{FULLPAGENAME}}]] [[HasTool::+]] OR [[-Has subobject::{{FULLPAGENAME}}]] [[HasTool::+]] |format=count}} > 0
+| [https://data-studio.terravac.cloud/prozessuebersicht?process={{urlencode:{{FULLPAGENAME}}}} Messdaten im Data Studio anzeigen]
+}}

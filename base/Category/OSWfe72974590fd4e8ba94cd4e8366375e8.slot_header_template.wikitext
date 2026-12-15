@@ -1,0 +1,3 @@
+{{#if: {{#ask: [[HasOutput::{{FULLPAGENAME}}]] [[HasTool::+]] OR [[HasOutput::{{FULLPAGENAME}}]] [[Has subobject.HasTool::+]] |?#- |mainlabel=- |format=plainlist |sep=, |headers=hide |searchlabel= |limit=50}}
+| [https://data-studio.terravac.cloud/prozessuebersicht?process={{urlencode:{{#ask: [[HasOutput::{{FULLPAGENAME}}]] [[HasTool::+]] OR [[HasOutput::{{FULLPAGENAME}}]] [[Has subobject.HasTool::+]] |?#- |mainlabel=- |format=plainlist |sep=, |headers=hide |searchlabel= |limit=50}}}} Messdaten im Data Studio anzeigen]
+}}
