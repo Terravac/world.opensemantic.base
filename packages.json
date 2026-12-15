@@ -15,7 +15,7 @@
             "globalID": "world.opensemantic.base",
             "label": "OSW Base",
             "description": "Provides base items like Article, Person, Project",
-            "version": "0.43.2",
+            "version": "0.43.2.1",
             "requiredPackages": [
                 "world.opensemantic.core"
             ],
